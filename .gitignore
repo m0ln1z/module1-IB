@@ -1,0 +1,19 @@
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+bin/
+
+# Test
+*.test
+*.out
+coverage.*
+
+# Deps
+vendor/
+
+.env
+.idea/
+.vscode/
+.DS_Store
